@@ -1,2 +1,32 @@
-# playroom-collective
-"Playroom Collective" is an open art group founded in 2023 by Vasily Ivanov and Ilya Minin. In their practice, the members explore play as a distinct form of human activity and a way of organizing space.
+# Игровая комната / Playroom Collective
+
+Сайт открытой художественной группы Василия Иванова и Ильи Минина, основанной в 2023 году.
+
+## Запуск
+Откройте `index.html` в браузере или опубликуйте репозиторий через GitHub Pages. Сборщик и npm-зависимости не требуются.
+
+## Структура
+- `index.html` — главная
+- `about.html` — концепция
+- `works.html` — каталог
+- `artist.html` — профили
+- `work.html` — карточка произведения
+- `data/` — каталоги в JSON
+- `styles.css` — визуальная система
+- `script.js` — мобильное меню
+
+## Источники
+- Василий Иванов, Museum AZ: https://museum-az.com/artists/vasiliy-ivanov/
+- |catalog| / c-среда: https://catalogfair.ru/galleries/c-sreda/
+- Inventus, Whitearch Gallery: https://whitearchgallery.ru/inventus
+- Илья Минин, VLADEY: https://vladey.net/ru/artist/minin-ilya
+
+## Достоверность
+В каталоге реальные названия и подтверждённые характеристики отделены от плейсхолдеров. Изображения работ и портреты намеренно не подменены чужими картинками. Визуальные CSS-формы служат заглушками.
+
+## Следующие шаги
+1. Добавить авторские фотографии и согласованные портреты в `assets/images/`.
+2. Заполнить каталог работ Ильи по авторскому портфолио.
+3. Подтвердить совместные выставки и участия группы.
+4. Проверить характеристики, размеры, технику и тираж каждой работы.
+5. Добавить английскую версию при необходимости.
